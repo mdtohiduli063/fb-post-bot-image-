@@ -1,0 +1,20 @@
+{
+  "facebook": {
+    "page_id": "1145659348619830",
+    "access_token": "EAAKIPiHsKG4BRaaqaTldztFdC7dev0PhSs9gReaXAAt4ZAXieEu00n0qmmzHgYHDyh8BJkLZCvukqKRhItwyHwbUpvpuFZBH3lUESDu4oNb8lIkiuVA0QT9q7AyuE7qI7jBnVQ7qIeNR0g9Rzse2CXCsPWluX98VvnvdoBOkiv9Xg5cei6PUNTR0yagF8UrLriYslo9"
+  },
+  "gemini": {
+    "api_key": ""
+  },
+  "bot": {
+    "interval_hours": 3,
+    "post_mode": "video",
+    "video_min_seconds": 15,
+    "video_max_seconds": 20
+  },
+  "paths": {
+    "logo": "./assets/logo.png",
+    "font": "./assets/font.ttf",
+    "audio_dir": "./assets"
+  }
+}
